@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./home.css">
+<link rel="icon" type="image/svg+xml" href="./mark.svg">
+<title>Ashemu Voice — Sinhala voice studio</title>
+<meta name="description" content="Listen to three AI-generated Sinhala speech demos from Ashemu Voice.">
+<script defer src="./home.js"></script></head>
+<body>
+<header class="wrap"><a class="brand" href="./" aria-label="Ashemu Voice home"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" aria-hidden="true"><path d="M4 18v5M12 11v18M20 4v32M28 9v21M36 16v8" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>Ashemu Voice</a>
+<nav><a href="#demo">Voice demo</a><a href="#how">How it works</a><a href="privacy.html">Privacy</a></nav>
+<button class="dark" id="enter">Listen <svg viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></button></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="eyebrow"><span></span>Sinhala voice studio</div>
+<h1>Your words.<br><em>Your voice.</em></h1>
+<p>Hear how Ashemu Voice turns Sinhala text into speech. Try three AI-generated samples in natural, calm and presenter styles.</p>
+<div id="signin"><button class="dark" id="listen"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4 20 12 7 20Z"/></svg>Play voice demo</button></div>
+<div class="note"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg> Public preview · No sign-in required</div>
+</div>
+<section class="scene" id="demo" aria-label="Sinhala voice demo">
+<div class="badges"><span class="tag"><svg viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 14a2 2 0 0 1 2-2h2v8H5a2 2 0 0 1-2-2zm18 0a2 2 0 0 0-2-2h-2v8h2a2 2 0 0 0 2-2z"/></svg> Voice demo</span></div>
+<div class="player">
+<div class="caption">
+<div><b id="style">Natural</b><span class="divider">/</span><span id="number">01 of 03</span></div>
+<div class="skip"><button id="previous" aria-label="Previous voice demo"><svg viewBox="0 0 24 24"><path d="m13 5-7 7 7 7M6 12h14"/></svg></button><button id="next" aria-label="Next voice demo"><svg viewBox="0 0 24 24"><path d="m11 5 7 7-7 7M4 12h14"/></svg></button></div></div>
+<p lang="si" aria-live="polite" id="phrase">ආයුබෝවන්! අද අපි ලස්සන කතාවක් අහමු.</p>
+<div class="track">
+<button aria-label="Play demo" id="play"><svg viewBox="0 0 24 24"><path id="glyph" fill="currentColor" d="M7 4 20 12 7 20Z"/></svg></button>
+<div class="scrub"><canvas id="wave" aria-hidden="true"></canvas><input id="seek" aria-label="Seek in demo" type="range" min="0" max="1000" value="0"></div>
+<time id="duration">0:03</time></div>
+</div>
+</section></section>
+<section id="how" aria-label="How it works">
+<article><span><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6"/></svg></span><div><h2>Train your voice</h2><p>Record 28 guided Sinhala passages at your own pace.</p></div></article>
+<article><span><svg viewBox="0 0 24 24"><path d="M2 10v4M6 7v10M10 3v18M14 8v8M18 5v14M22 10v4"/></svg></span><div><h2>Shape the delivery</h2><p>Choose from 15 expressions and fine-tune pitch and speed.</p></div></article>
+<article><span><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span><div><h2>Export your audio</h2><p>Download your speech as a clear, 24 kHz WAV file.</p></div></article>
+</section>
+</main>
+</body></html>
