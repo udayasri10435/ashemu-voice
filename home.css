@@ -75,4 +75,15 @@ code{overflow-wrap:anywhere}
 #signin .dark{border-radius:14px;font-size:16px;background:#d84727;padding:16px 26px;display:inline-flex;align-items:center}
 #signin .dark:hover{background:#b93b20;color:#fff}
 #signin .dark svg{width:19px;height:19px}
+#signin{display:flex;flex-wrap:wrap;gap:12px}
+#signin #continueGoogle{padding:0 18px;gap:10px;min-height:54px}
+#accountNote{color:#595e5d}
+#googleButton{display:flex;justify-content:center;min-height:40px}
+@media(max-width:850px){#signin{justify-content:center}}
+@media(max-width:520px){#signin>*{width:100%;max-width:330px}}
+#email{overflow-wrap:anywhere;font-weight:600;color:var(--ink)}
+#defaultDemo{display:block;width:100%;padding:12px;font:inherit;border-radius:10px;margin-top:8px;background:white;color:var(--ink);border:1px solid #ccc}
+#access .hint,#preference{font-size:14px}
+#access .actions{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding-top:16px}
+#googleButton:empty{display:none}
 @media(max-width:375px){.brand{font-size:16px}header{gap:6px}.dark{padding:8px 11px}}
